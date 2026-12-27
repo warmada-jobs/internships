@@ -1,21 +1,20 @@
 # US Internships
 
-Open internships and co-ops at US employers: 1,452 internships at 338 companies, each posted in the last 6 months and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=internships).** Last updated 2026-12-26.
+Open internships and co-ops at US employers: 1,450 internships at 338 companies, each posted in the last 6 months and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=internships).** Last updated 2026-12-27.
 
-**Showing the 500 newest of 1,452.** All 1,452 are in [the JSON](https://warmada.com/lists/internships.json). Browse the newest on [warmada.com/internships](https://warmada.com/internships?utm_source=github&utm_medium=list&utm_campaign=internships).
+**Showing the 500 newest of 1,450.** All 1,450 are in [the JSON](https://warmada.com/lists/internships.json). Browse the newest on [warmada.com/internships](https://warmada.com/internships?utm_source=github&utm_medium=list&utm_campaign=internships).
 
-**By category:** Software Engineering (237) · Data Science / AI / ML (88) · Product Management (19) · Quant / Finance (96) · Hardware Engineering (256) · Other (756)
+**By category:** Software Engineering (236) · Data Science / AI / ML (88) · Product Management (19) · Quant / Finance (96) · Hardware Engineering (257) · Other (754)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. The category comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## Software Engineering (68 of 237)
+## Software Engineering (67 of 236)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Centerfield](https://warmada.com/companies/centerfield?utm_source=github&utm_medium=list&utm_campaign=internships) | Software Engineer Intern (6-Month) | Los Angeles, California | Dec 21 | [Apply](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb) · [Find the hiring manager](https://warmada.com/job/centerfield-software-engineer-intern-6-month-a400672f-be73-47a1-b665-50c44fa8d9c6?utm_source=github&utm_medium=list&utm_campaign=internships) |
-| [Clera](https://warmada.com/companies/clera?utm_source=github&utm_medium=list&utm_campaign=internships) | Product Engineer Intern, Mobile | United States | Dec 19 | [Apply](https://jobs.ashbyhq.com/Clera/75aac028-a5c2-4947-bf89-65da8818b96f) · [Find the hiring manager](https://warmada.com/job/clera-product-engineer-intern-mobile-eeb5d186-0fa3-464c-a29d-278bb12515e4?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | [Apex Technology, Inc.](https://warmada.com/companies/apex-technology-inc?utm_source=github&utm_medium=list&utm_campaign=internships) | Software Engineering (FPGA) Internship (Summer 2027) | Los Angeles, California, United States | Dec 18 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064) · [Find the hiring manager](https://warmada.com/job/apex-technology-inc-software-engineering-fpga-internship-summer-2027-c4e8fef9-0a67-4b3e-ad4b-de0b4290742a?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | [Rubrik](https://warmada.com/companies/rubrik?utm_source=github&utm_medium=list&utm_campaign=internships) | Software Engineering Intern, Summer 2027 | Palo Alto, CA | Dec 18 | [Apply](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) · [Find the hiring manager](https://warmada.com/job/rubrik-software-engineering-intern-summer-2027-6a781e0c-9765-47f9-9683-ae49007ff211?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | [Shield AI](https://warmada.com/companies/shield-ai?utm_source=github&utm_medium=list&utm_campaign=internships) | 2027 Summer Intern - Supplier Development Engineer - 6463 | Dallas, TX, US | Dec 18 | [Apply](https://jobs.ashbyhq.com/shield/463966b6-fd51-47ef-b9b1-cb53c47cc275) · [Find the hiring manager](https://warmada.com/job/shield-ai-2027-summer-intern-supplier-development-engineer-6463-f94236cd-9bd1-4b28-9f37-0fbf0871386c?utm_source=github&utm_medium=list&utm_campaign=internships) |
@@ -168,7 +167,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Santander](https://warmada.com/companies/santander?utm_source=github&utm_medium=list&utm_campaign=internships) | 2028 Investment Banking Summer Analyst - Los Angeles | UCM - Los Angeles | Nov 30 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/UCM---Los-Angeles/XMLNAME-2028-Investment-Banking-Summer-Analyst---Los-Angeles_Req1636509) · [Find the hiring manager](https://warmada.com/job/santander-2028-investment-banking-summer-analyst-los-angeles-845fdb91-4741-4738-9283-48ab4e228b5f?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | [Santander](https://warmada.com/companies/santander?utm_source=github&utm_medium=list&utm_campaign=internships) | 2028 Investment Banking Summer Analyst Program – San Francisco | UCM - San Francisco | Nov 30 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/UCM---San-Francisco/XMLNAME-2028-Investment-Banking-Summer-Analyst-Program---San-Francisco_Req1636519) · [Find the hiring manager](https://warmada.com/job/santander-2028-investment-banking-summer-analyst-program-san-francisco-a68a2d38-d37e-4c0c-88c5-13317abbab48?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
-## Hardware Engineering (61 of 256)
+## Hardware Engineering (61 of 257)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -234,7 +233,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Shield AI](https://warmada.com/companies/shield-ai?utm_source=github&utm_medium=list&utm_campaign=internships) | Electrical Engineering - 2027 January Co-Op | San Diego, CA, US | Nov 24 | [Apply](https://jobs.ashbyhq.com/shield/7c6f4d6d-fac0-4d71-9d4e-7581db11dc33) · [Find the hiring manager](https://warmada.com/job/shield-ai-electrical-engineering-2027-january-co-op-f30e99b6-cdcb-4d05-b2ef-177c352129d2?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | [Illumio](https://warmada.com/companies/illumio?utm_source=github&utm_medium=list&utm_campaign=internships) | AI-Based Scale &amp; Performance Test Automation Intern | Sunnyvale, California - HQ | Nov 24 | [Apply](https://jobs.ashbyhq.com/illumio/78a9e57d-c213-405b-9cf3-6e68109a4ce7) · [Find the hiring manager](https://warmada.com/job/illumio-ai-based-scale-and-performance-test-automation-intern-821c94c0-ff1f-472d-b2e1-5dcc7e5f7aad?utm_source=github&utm_medium=list&utm_campaign=internships) |
 
-## Other (301 of 756)
+## Other (302 of 754)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -539,3 +538,4 @@ A bad listing? Email hello@warmada.com with the link.
 | [GE Vernova](https://warmada.com/companies/ge-vernova?utm_source=github&utm_medium=list&utm_campaign=internships) | GE Vernova MES Implementation &amp; Manufacturing Data Internship - Summer 2027 | Charleroi USA | Nov 24 | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Charleroi-USA/GE-Vernova-MES-Implementation---Manufacturing-Data-Internship---Summer-2027_R5059700-2) · [Find the hiring manager](https://warmada.com/job/ge-vernova-ge-vernova-mes-implementation-and-manufacturing-data-internship-summe-696a1e15-6369-48b0-8d71-cfe805289f08?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | [GE Vernova](https://warmada.com/companies/ge-vernova?utm_source=github&utm_medium=list&utm_campaign=internships) | GE Vernova Engineering Automation Internship - Summer 2027 | Charleroi USA | Nov 24 | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-2) · [Find the hiring manager](https://warmada.com/job/ge-vernova-ge-vernova-engineering-automation-internship-summer-2027-bf06f642-47bd-444e-822c-bfc53e2a0a28?utm_source=github&utm_medium=list&utm_campaign=internships) |
 | [GE Vernova](https://warmada.com/companies/ge-vernova?utm_source=github&utm_medium=list&utm_campaign=internships) | GE Vernova Manufacturing Quality &amp; Digital Work Instructions Internship - Summer 2027 | Charleroi USA | Nov 24 | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Charleroi-USA/GE-Vernova-Manufacturing-Quality---Digital-Work-Instructions-Internship---Summer-2027_R5059702-2) · [Find the hiring manager](https://warmada.com/job/ge-vernova-ge-vernova-manufacturing-quality-and-digital-work-instructions-intern-fb467abb-f0dd-44b9-b0e9-f2c868482af5?utm_source=github&utm_medium=list&utm_campaign=internships) |
+| [GE Vernova](https://warmada.com/companies/ge-vernova?utm_source=github&utm_medium=list&utm_campaign=internships) | GE Vernova Robotics &amp; Manufacturing Automation Internship - Summer 2027 | Charleroi USA | Nov 24 | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Charleroi-USA/GE-Vernova-Robotics---Manufacturing-Automation-Internship---Summer-2027_R5059698-2) · [Find the hiring manager](https://warmada.com/job/ge-vernova-ge-vernova-robotics-and-manufacturing-automation-internship-summer-20-c4755cc1-b09f-4202-8f04-6fa27c0c2081?utm_source=github&utm_medium=list&utm_campaign=internships) |
